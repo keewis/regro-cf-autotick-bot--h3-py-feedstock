@@ -69,13 +69,13 @@ tests:
           then:
             - if: match(python, ">=3.15")
               then:
-                - Lib/python/site-packages/h3/_cy/cells.*.pyd
-                - Lib/python/site-packages/h3/_cy/edges.*.pyd
-                - Lib/python/site-packages/h3/_cy/error_system.*.pyd
-                - Lib/python/site-packages/h3/_cy/latlng.*.pyd
-                - Lib/python/site-packages/h3/_cy/to_multipoly.*.pyd
-                - Lib/python/site-packages/h3/_cy/util.*.pyd
-                - Lib/python/site-packages/h3/_cy/vertex.*.pyd
+                - lib/python/site-packages/h3/_cy/cells.*.pyd
+                - lib/python/site-packages/h3/_cy/edges.*.pyd
+                - lib/python/site-packages/h3/_cy/error_system.*.pyd
+                - lib/python/site-packages/h3/_cy/latlng.*.pyd
+                - lib/python/site-packages/h3/_cy/to_multipoly.*.pyd
+                - lib/python/site-packages/h3/_cy/util.*.pyd
+                - lib/python/site-packages/h3/_cy/vertex.*.pyd
               else:
                 - Lib/site-packages/h3/_cy/cells.*.pyd
                 - Lib/site-packages/h3/_cy/edges.*.pyd
